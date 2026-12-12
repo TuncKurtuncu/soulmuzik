@@ -11,6 +11,7 @@
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
 <link rel="stylesheet" href="./tipografi.css">
+<link rel="stylesheet" href="./menu.css">
 <script src="./vendor/open-from-disk.js?v=20261212" data-key="3b8e53ba-a222-40f3-bc96-137351322332" data-page="index.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
@@ -29,6 +30,10 @@ a{color:#C2410C}a:hover{color:#9A3412}
 section[id],div[id]{scroll-margin-top:24px}
 img{max-width:100%}
 input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
+.phone-field{display:flex;align-items:center;height:52px;border:2px solid #0B0B0C;border-radius:14px;background:#FFFFFF;overflow:hidden;box-sizing:border-box}
+.phone-field:focus-within{outline:2px solid #0B0B0C;outline-offset:2px}
+.phone-field .phone-prefix{padding-left:16px;font-size:16px;font-weight:600;color:#0B0B0C}
+.phone-field input{flex:1;min-width:0;height:100%;border:0;padding:0 16px 0 8px;background:transparent;font-size:16px;font-family:inherit;outline:none}
 .brand-logo{height:96px;width:auto;display:block}
 .footer-logo{height:80px;width:auto;display:block}
 .home-hero-copy{
@@ -102,7 +107,10 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <a href="#top" aria-label="Soul Müzik Sanat Atölyesi" style="display:flex;align-items:center;text-decoration:none">
 <img class="brand-logo" src="./logo.jpeg" alt="Soul Müzik Sanat Atölyesi" width="192" height="96">
 </a>
-<nav class="site-nav" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;font-size:15px;font-weight:500">
+<button id="menu-toggle" class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-menu">
+<span></span><span></span><span></span>
+</button>
+<nav id="site-menu" class="site-nav" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;font-size:15px;font-weight:500">
 <a href="#hakkimizda" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Hakkımızda</a>
 <a href="./dersler.html" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Dersler</a>
 <a href="#magaza" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Mağaza</a>
@@ -346,8 +354,11 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <input id="wa-name" type="text" name="Ad Soyad" autocomplete="name" required style="height:52px;padding:0 16px;border-radius:14px;border:2px solid #0B0B0C;background:#FFFFFF;font-size:16px;font-family:inherit">
 </label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#0B0B0C">Telefon
-<input id="wa-phone" type="tel" name="Telefon" autocomplete="tel" inputmode="numeric" minlength="10" pattern="[0-9]{10}" title="10 haneli telefon numarası. Örnek: 5555555555" placeholder="5555555555" aria-describedby="wa-phone-help" required style="height:52px;padding:0 16px;border-radius:14px;border:2px solid #0B0B0C;background:#FFFFFF;font-size:16px;font-family:inherit">
-<span id="wa-phone-help" style="font-weight:400;font-size:12px;line-height:1.4;color:#0B0B0C">10 haneli telefon numarası. Örnek: 5555555555</span>
+<div class="phone-field">
+<span class="phone-prefix" aria-hidden="true">+90</span>
+<input id="wa-phone" type="tel" name="Telefon" autocomplete="tel-national" inputmode="numeric" placeholder="555 555 55 55" aria-describedby="wa-phone-help" required>
+</div>
+<span id="wa-phone-help" style="font-weight:400;font-size:12px;line-height:1.4;color:#0B0B0C">10 haneli numara. Örnek: 555 555 55 55</span>
 </label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#0B0B0C">İlgilendiğiniz hizmet
 <select id="wa-service" name="Hizmet" style="height:52px;padding:0 12px;border-radius:14px;border:2px solid #0B0B0C;background:#FFFFFF;font-size:16px;font-family:inherit">
@@ -473,18 +484,40 @@ faqs: [
       if (digits.indexOf('90') === 0) digits = digits.slice(2);
       else if (digits.charAt(0) === '0') digits = digits.slice(1);
     }
+    digits = digits.slice(0, 10);
+    if (digits.charAt(0) === '0') digits = digits.slice(1);
     return digits.slice(0, 10);
+  }
+  function formatTrPhone(raw) {
+    var digits = normalizePhone(raw);
+    var value = '';
+    if (digits.length > 0) value += digits.slice(0, 3);
+    if (digits.length > 3) value += ' ' + digits.slice(3, 6);
+    if (digits.length > 6) value += ' ' + digits.slice(6, 8);
+    if (digits.length > 8) value += ' ' + digits.slice(8, 10);
+    return value;
+  }
+  function updatePhoneValidity(el) {
+    var digits = normalizePhone(el.value);
+    el.setCustomValidity(digits.length === 0 || digits.length === 10 ? '' : 'Lütfen 10 haneli telefon numarası girin.');
   }
   document.addEventListener('input', function (event) {
     var el = event.target;
     if (!el || el.id !== 'wa-phone') return;
-    var digits = normalizePhone(el.value);
-    if (el.value !== digits) el.value = digits;
+    var formatted = formatTrPhone(el.value);
+    if (el.value !== formatted) el.value = formatted;
+    updatePhoneValidity(el);
   });
   document.addEventListener('submit', function (event) {
     var form = event.target;
     if (!form || form.id !== 'wa-form') return;
     event.preventDefault();
+    var phoneInput = form.querySelector('#wa-phone');
+    updatePhoneValidity(phoneInput);
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
     var name = read(form, '#wa-name');
     var phone = normalizePhone(read(form, '#wa-phone'));
     var service = read(form, '#wa-service');
@@ -493,7 +526,7 @@ faqs: [
       'Merhaba, Soul Müzik için başvuru yapmak istiyorum.',
       '',
       'Ad Soyad: ' + name,
-      'Telefon: ' + phone,
+      'Telefon: +90 ' + formatTrPhone(phone),
       'İlgilendiğim hizmet: ' + service
     ];
     if (note) lines.push('Açıklama: ' + note);
@@ -511,5 +544,6 @@ faqs: [
   });
 })();
 </script>
+<script src="./menu.js"></script>
 </body>
 </html>
