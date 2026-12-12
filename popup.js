@@ -1,7 +1,8 @@
-(function () {
+(async function () {
   const campaign = {
     id: 'magaza-acilis-1',
     image: './gorseller/acilis-duyurusu.jpg',
+    imageWebp: './gorseller/acilis-duyurusu.webp',
     title: 'Enstrümanını bul.',
     description: 'Piyano, gitar ve keman seçeneklerini Soul Müzik’te keşfet.',
     buttonText: 'Mağazayı İncele',
@@ -24,7 +25,10 @@
   dialog.setAttribute('aria-describedby', 'opening-popup-description');
   dialog.innerHTML = `
     <button class="opening-popup-close" type="button" aria-label="Duyuruyu kapat" autofocus>×</button>
-    <img class="opening-popup-image" width="1040" height="585" alt="">
+    <picture>
+      <source type="image/webp">
+      <img class="opening-popup-image" width="1040" height="585" alt="" fetchpriority="high">
+    </picture>
     <div class="opening-popup-body">
       <h2 id="opening-popup-title"></h2>
       <p id="opening-popup-description"></p>
@@ -32,7 +36,9 @@
     </div>
   `;
 
-  dialog.querySelector('img').src = campaign.image;
+  const image = dialog.querySelector('img');
+  dialog.querySelector('source').srcset = campaign.imageWebp;
+  image.src = campaign.image;
   dialog.querySelector('h2').textContent = campaign.title;
   dialog.querySelector('p').textContent = campaign.description;
 
@@ -47,6 +53,13 @@
   dialog.addEventListener('close', () => dialog.remove(), { once: true });
 
   document.body.append(dialog);
+  if (image.decode) {
+    try {
+      await image.decode();
+    } catch {
+      dialog.querySelector('picture').remove();
+    }
+  }
   dialog.showModal();
   try {
     sessionStorage.setItem(storageKey, '1');

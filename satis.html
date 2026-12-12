@@ -22,11 +22,14 @@
 <link rel="stylesheet" href="./tipografi.css">
 <link rel="stylesheet" href="./menu.css">
 <link rel="stylesheet" href="./popup.css">
+<link rel="preload" as="image" href="./gorseller/logo-web.jpg" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" imagesrcset="./gorseller/satis-hero-640.webp 640w, ./gorseller/satis-hero.webp 1120w" imagesizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)" fetchpriority="high">
+<style>x-dc{display:none!important}</style>
 <script defer src="./popup.js"></script>
-<script src="./vendor/open-from-disk.js?v=20261212"></script>
-<script src="./vendor/react.js"></script>
-<script src="./vendor/react-dom.js"></script>
-<script src="./support.js"></script>
+<script defer src="./vendor/open-from-disk.js?v=20261212"></script>
+<script defer src="./vendor/react.js"></script>
+<script defer src="./vendor/react-dom.js"></script>
+<script defer src="./support.js"></script>
 </head>
 <body>
 <x-dc>
@@ -75,7 +78,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div class="site-header">
 <header style="max-width:1280px;margin:0 auto;padding:20px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <a href="./index.html" aria-label="Soul Müzik ana sayfa" style="display:flex;align-items:center;text-decoration:none">
-<img class="brand-logo" src="./logo.jpeg" alt="Soul Müzik Sanat Atölyesi" width="192" height="96">
+<img class="brand-logo" src="./gorseller/logo-web.jpg" alt="Soul Müzik Sanat Atölyesi" width="192" height="96" fetchpriority="high">
 </a>
 <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-menu">
 <span></span><span></span><span></span>
@@ -106,7 +109,10 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div style="flex:1 1 380px;min-width:0">
 <div style="max-width:520px;margin:0 auto">
 <div class="media-frame media-satis-hero" style="aspect-ratio:4/5;border-radius:32px">
+<picture>
+<source type="image/webp" srcset="./gorseller/satis-hero-640.webp 640w, ./gorseller/satis-hero.webp 1120w" sizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)">
 <img src="./gorseller/satis-hero.jpg" srcset="./gorseller/satis-hero-640.jpg 640w, ./gorseller/satis-hero.jpg 1120w" sizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)" width="1120" height="1400" fetchpriority="high" alt="Temsili müzik mağazasında bir klasik gitar ve dijital piyano">
+</picture>
 </div>
 </div>
 </div>
@@ -130,7 +136,10 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <sc-for list="{{products}}" as="p" hint-placeholder-count="3">
 <article style="display:flex;flex-direction:column;min-width:0">
 <div class="media-frame" style="aspect-ratio:4/3;border-radius:24px">
+<picture>
+<source type="image/webp" srcset="./gorseller/{{p.image}}-480.webp 480w, ./gorseller/{{p.image}}.webp 960w" sizes="(min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <img src="./gorseller/{{p.image}}.jpg" srcset="./gorseller/{{p.image}}-480.jpg 480w, ./gorseller/{{p.image}}.jpg 960w" sizes="auto, (min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="960" height="720" loading="lazy" decoding="async" alt="{{p.imageAlt}}">
+</picture>
 </div>
 <div style="display:flex;flex-direction:column;gap:12px;padding-top:18px">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#C2410C">{{p.no}} · {{p.tag}}</span>
@@ -206,7 +215,10 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
 <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column">
 <div class="media-frame store-media" style="flex:1;min-height:0;border-radius:28px">
+<picture>
+<source type="image/webp" srcset="./gorseller/satis-magaza-640.webp 640w, ./gorseller/satis-magaza.webp 1200w" sizes="(min-width:1280px) 596px, (min-width:928px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <img src="./gorseller/satis-magaza.jpg" srcset="./gorseller/satis-magaza-640.jpg 640w, ./gorseller/satis-magaza.jpg 1200w" sizes="auto, (min-width:1280px) 596px, (min-width:928px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="1200" height="675" loading="lazy" decoding="async" alt="Piyano ve gitarların sergilendiği temsili müzik mağazası">
+</picture>
 </div>
 </div>
 <div style="flex:1 1 420px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;justify-content:center">
@@ -277,7 +289,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div style="max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:32px">
 <div style="display:flex;flex-direction:column;gap:14px">
 <span style="display:inline-flex;align-self:flex-start;align-items:center;background:#FFFFFF;border-radius:16px;padding:10px 14px">
-<img class="footer-logo" src="./logo.jpeg" alt="Soul Müzik Sanat Atölyesi" width="160" height="80">
+<img class="footer-logo" src="./gorseller/logo-web.jpg" alt="Soul Müzik Sanat Atölyesi" width="160" height="80" loading="lazy" decoding="async">
 </span>
 <span style="font-size:14px;line-height:1.5;color:#A1A1AA">Hayallerin notalara dönüştüğü yer.</span>
 </div>

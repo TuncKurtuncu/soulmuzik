@@ -46,11 +46,13 @@
 <link rel="stylesheet" href="./tipografi.css">
 <link rel="stylesheet" href="./menu.css">
 <link rel="stylesheet" href="./popup.css">
+<link rel="preload" as="image" href="./gorseller/logo-web.jpg" fetchpriority="high">
+<style>x-dc{display:none!important}</style>
 <script defer src="./popup.js"></script>
-<script src="./vendor/open-from-disk.js?v=20261212"></script>
-<script src="./vendor/react.js"></script>
-<script src="./vendor/react-dom.js"></script>
-<script src="./support.js"></script>
+<script defer src="./vendor/open-from-disk.js?v=20261212"></script>
+<script defer src="./vendor/react.js"></script>
+<script defer src="./vendor/react-dom.js"></script>
+<script defer src="./support.js"></script>
 </head>
 <body>
 <x-dc>
@@ -160,7 +162,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div class="site-header">
 <header style="max-width:1280px;margin:0 auto;padding:20px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <a href="#top" aria-label="Soul Müzik Sanat Atölyesi" style="display:flex;align-items:center;text-decoration:none">
-<img class="brand-logo" src="./logo.jpeg" alt="Soul Müzik Sanat Atölyesi" width="192" height="96">
+<img class="brand-logo" src="./gorseller/logo-web.jpg" alt="Soul Müzik Sanat Atölyesi" width="192" height="96" fetchpriority="high">
 </a>
 <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-menu">
 <span></span><span></span><span></span>
@@ -331,7 +333,10 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div class="location-map">
 <iframe title="Soul Müzik Sanat Atölyesi Google Maps konumu" src="https://maps.google.com/maps?q=Soul+M%C3%BCzik+Sanat+At%C3%B6lyesi%2C+100.+Y%C4%B1l+Mahallesi+1006.+Sokak+15%2FA%2C+Karab%C3%BCk&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" width="600" height="440" loading="lazy" allowfullscreen></iframe>
 <a class="location-map-preview" href="https://maps.google.com/maps?cid=4965354545039005036" target="_blank" rel="noopener" aria-label="Soul Müzik konumunu Google Haritalar’da aç">
+<picture>
+<source type="image/webp" srcset="./gorseller/magaza-konum.webp">
 <img src="./gorseller/magaza-konum.png" width="640" height="640" loading="lazy" alt="">
+</picture>
 <span class="location-map-label">Google Haritalar’da Aç</span>
 </a>
 <a class="location-map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap katkıcıları</a>
@@ -397,7 +402,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div style="max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:32px">
 <div style="display:flex;flex-direction:column;gap:14px">
 <span style="display:inline-flex;align-self:flex-start;align-items:center;background:#FFFFFF;border-radius:16px;padding:10px 14px">
-<img class="footer-logo" src="./logo.jpeg" alt="Soul Müzik Sanat Atölyesi" width="160" height="80">
+<img class="footer-logo" src="./gorseller/logo-web.jpg" alt="Soul Müzik Sanat Atölyesi" width="160" height="80" loading="lazy" decoding="async">
 </span>
 <span style="font-size:14px;line-height:1.5;color:#A1A1AA">Hayallerin notalara dönüştüğü yer.</span>
 </div>
