@@ -1,0 +1,25 @@
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+}
+
+h2 {
+  letter-spacing: -0.05em;
+}
+
+.baslik-vurgusu {
+  color: #A93316;
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+#kayit .baslik-vurgusu {
+  color: inherit;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}

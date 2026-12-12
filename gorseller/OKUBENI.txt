@@ -1,0 +1,11 @@
+SOUL MÜZİK – DERSLER SAYFASI GÖRSELLERİ
+
+Dersler sayfası aşağıdaki JPG dosyalarını ilgili alanlarda gösterir.
+
+1. akademi-hero.jpg      → Dersler sayfası üst görsel alanı (dikey, yaklaşık 4:5)
+2. piyano.jpg            → Piyano dersi görsel alanı (yatay, yaklaşık 4:3)
+3. gitar.jpg             → Gitar dersi görsel alanı (yatay, yaklaşık 4:3)
+4. keman.jpg             → Keman dersi görsel alanı (yatay, yaklaşık 4:3)
+5. diger-enstrumanlar.jpg → Diğer Enstrümanlar görsel alanı (yatay, yaklaşık 4:3)
+
+Görseller yapay zekâyla üretilmiş temsili ders sahneleridir.
