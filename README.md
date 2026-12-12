@@ -1,11 +1,8 @@
-# Tasarım 2 · Editoryal — design reference
+# Soul Müzik – web sitesi
 
-This is a design mockup created in a visual design tool, exported as a
-standalone page. Treat it as a REFERENCE MOCKUP, not production code:
-the markup and inline styles carry the design's precise values — colors,
-font sizes, spacing, radii, shadows, layout — which an implementation
-should replicate faithfully in its own components and styling system
-rather than copy wholesale.
+Soul Müzik Sanat Atölyesi için statik web sitesi. Ana sayfa `index.html`,
+dersler sayfası `dersler.html`. Site; ders tanıtımları, Instagram bağlantısı,
+Google Maps konumu ve WhatsApp başvuru formu içerir.
 
 ## Contents
 
@@ -36,3 +33,15 @@ stays blank, it may load module scripts, a script over 2 MB, or files of its
 own. To see those, or your own edits to these files, open it through a local
 web server: for example, run `python3 -I -m http.server --bind localhost` in
 this folder and open http://localhost:8000/.
+
+## Publishing
+
+This is a static site. For GitHub Pages, open the repository settings, go to
+**Pages**, choose **Deploy from a branch**, then select **main** and **/(root)**.
+The included `.nojekyll` file keeps the folder structure intact. The site will
+be available at `https://tunckurtuncu.github.io/soulmuzik/` after the first
+deployment.
+
+The application form opens WhatsApp with the entered name, phone, service and
+optional note. A live internet connection is required for the Google Maps
+embed and Instagram link.
