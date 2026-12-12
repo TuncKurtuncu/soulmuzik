@@ -47,6 +47,7 @@ background-repeat:no-repeat, no-repeat, repeat;
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion: reduce){.slide{animation:none !important}html{scroll-behavior:auto}}
 @media (max-width:720px){.brand-logo{height:76px}.footer-logo{height:64px}section[id],div[id]{scroll-margin-top:128px}}
+@media (max-width:900px){.store-media{flex:none !important;aspect-ratio:16/9}}
 </style>
 </helmet>
 <div style="width:100%;background:#FFFFFF;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C">
@@ -85,7 +86,6 @@ background-repeat:no-repeat, no-repeat, repeat;
 <div style="flex:1 1 380px;min-width:0">
 <div style="max-width:520px;margin:0 auto">
 <div class="media-frame media-satis-hero" style="aspect-ratio:4/5;border-radius:32px"></div>
-<p style="margin:10px 0 0;font-size:13px;color:#71717A">Yapay zekâyla üretilmiş temsili mağaza görseli</p>
 </div>
 </div>
 </section>
@@ -108,7 +108,6 @@ background-repeat:no-repeat, no-repeat, repeat;
 <sc-for list="{{products}}" as="p" hint-placeholder-count="3">
 <article style="display:flex;flex-direction:column;min-width:0">
 <div class="media-frame {{p.media}}" style="aspect-ratio:4/3;border-radius:24px"></div>
-<p style="margin:10px 0 0;font-size:13px;color:#71717A">Yapay zekâyla üretilmiş temsili ürün görseli</p>
 <div style="display:flex;flex-direction:column;gap:12px;padding-top:18px">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#C2410C">{{p.no}} · {{p.tag}}</span>
 <h3 style="margin:0;font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.05">{{p.name}}</h3>
@@ -162,11 +161,10 @@ background-repeat:no-repeat, no-repeat, repeat;
 <h2 style="margin:0 0 20px;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Yerinde <em class="baslik-vurgusu">deneyin.</em></h2>
 <p style="margin:0 0 36px;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Enstrümanları yakından inceleyin, seslerini dinleyin ve size uygun modeli mağazamızda deneyin. Karabük 100. Yıl’daki mağazamızda sizi bekleriz.</p>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
-<div style="flex:1 1 560px;min-width:0">
-<div class="media-frame media-magaza" style="aspect-ratio:16/9;border-radius:28px"></div>
-<p style="margin:10px 0 0;font-size:13px;color:#71717A">Yapay zekâyla üretilmiş temsili mağaza görseli</p>
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column">
+<div class="media-frame media-magaza store-media" style="flex:1;min-height:0;border-radius:28px"></div>
 </div>
-<div style="flex:1 1 320px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;justify-content:center">
+<div style="flex:1 1 420px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;justify-content:center">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C">Adres</span>
 <h3 style="margin:0;font-weight:700;font-size:28px;line-height:1.15;letter-spacing:-0.02em">Soul Müzik Sanat Atölyesi</h3>
 <p style="margin:0;font-size:17px;line-height:1.6;color:#3E3E42">100. Yıl Mahallesi<br>1006. Sokak 15/A<br>Karabük</p>
