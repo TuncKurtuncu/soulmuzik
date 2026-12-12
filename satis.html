@@ -3,12 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Satış – Soul Müzik | Piyano, Gitar, Keman</title>
-<meta name="description" content="Soul Müzik mağazası: piyano, gitar, keman, dijital piyanolar, ses sistemleri ve aksesuarlar. NUX, Kurzweil ve Artesia yetkili bayisi.">
+<title>Karabük Enstrüman Mağazası | Soul Müzik</title>
+<meta name="description" content="Karabük 100. Yıl’da piyano, gitar, keman, ses sistemleri ve aksesuarlar. Soul Müzik mağazasında enstrümanları her gün 11.00–19.00 arasında deneyin.">
+<link rel="canonical" href="https://tunckurtuncu.github.io/soulmuzik/satis.html">
 <meta name="theme-color" content="#FF5A1F">
-<meta property="og:title" content="Satış – Soul Müzik | Piyano, Gitar, Keman">
+<meta property="og:title" content="Karabük Enstrüman Mağazası | Soul Müzik">
 <meta property="og:description" content="Piyano, gitar, keman ve müzik ekipmanları. Mağazamızda deneyin, ihtiyacınıza uygun modeli birlikte seçelim.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Soul Müzik">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://tunckurtuncu.github.io/soulmuzik/satis.html">
+<meta property="og:image" content="https://tunckurtuncu.github.io/soulmuzik/gorseller/satis-magaza.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Piyano ve gitarların sergilendiği temsili müzik mağazası">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
 <link rel="stylesheet" href="./tipografi.css">
 <link rel="stylesheet" href="./menu.css">
@@ -20,15 +29,13 @@
 <body>
 <x-dc>
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>
 html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
 body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C;background:#FFFFFF}
 a{color:#C2410C}a:hover{color:#9A3412}
 .site-header{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #EFEFF2}
-section[id],div[id]{scroll-margin-top:152px}
+section[id],div[id],.online-sales-card[id]{scroll-margin-top:152px}
 img{max-width:100%}
 .brand-logo{height:96px;width:auto;display:block}
 .footer-logo{height:80px;width:auto;display:block}
@@ -41,22 +48,22 @@ details.faq-item > summary:hover h3{color:#C2410C}
 .faq-icon::before{content:"+"}
 details[open] .faq-icon::before{content:"−"}
 details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E42;max-width:840px}
-.media-frame{
-background-color:#0B0B0C;
-background-image:linear-gradient(180deg, rgba(11,11,12,0.04), rgba(11,11,12,0.42)), var(--media-img, none), repeating-radial-gradient(circle at 30% 25%, #2A2A30 0 2px, #0B0B0C 2px 9px);
-background-size:cover, cover, auto;
-background-position:center, center, center;
-background-repeat:no-repeat, no-repeat, repeat;
-}
-.media-satis-hero{--media-img:url('./gorseller/satis-hero.jpg');background-image:linear-gradient(180deg, rgba(11,11,12,0.06), rgba(11,11,12,0.58)), var(--media-img, none), repeating-radial-gradient(circle at 30% 25%, #2A2A30 0 2px, #0B0B0C 2px 9px)}
-.media-piyano{--media-img:url('./gorseller/satis-piyano.jpg')}
-.media-gitar{--media-img:url('./gorseller/satis-gitar.jpg')}
-.media-keman{--media-img:url('./gorseller/satis-keman.jpg')}
-.media-magaza{--media-img:url('./gorseller/satis-magaza.jpg')}
+.media-frame{position:relative;overflow:hidden;background:#0B0B0C}
+.media-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.media-frame::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,11,12,0.04),rgba(11,11,12,0.42))}
+.media-satis-hero::after{background:linear-gradient(180deg,rgba(11,11,12,0.06),rgba(11,11,12,0.58))}
+.online-sales{max-width:1280px;margin:0 auto;padding:16px 32px 56px;box-sizing:border-box}
+.online-sales h2{margin:0 0 24px;font-size:clamp(34px,5vw,64px);line-height:1}
+.online-sales-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:clamp(20px,4vw,32px);border:2px solid #0B0B0C;border-radius:24px}
+.online-sales-card + .online-sales-card{margin-top:16px}
+.online-sales-card h3{margin:0;font-size:clamp(24px,3vw,32px);line-height:1.1}
+.online-sales-card p{margin:8px 0 0;color:#3E3E42;line-height:1.55}
+.online-sales-action{display:inline-flex;align-items:center;box-sizing:border-box;max-width:100%;min-height:48px;padding:10px 20px;border-radius:999px;background:#FF5A1F;color:#0B0B0C;font-weight:700;text-decoration:none}
+.online-sales-action[href]:hover{background:#E85D2A;color:#0B0B0C}
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion: reduce){.slide{animation:none !important}html{scroll-behavior:auto}}
-@media (max-width:720px){.brand-logo{height:76px}.footer-logo{height:64px}section[id],div[id]{scroll-margin-top:128px}}
-@media (max-width:900px){.store-media{flex:none !important;aspect-ratio:16/9}}
+@media (max-width:720px){.brand-logo{height:76px}.footer-logo{height:64px}section[id],div[id],.online-sales-card[id]{scroll-margin-top:128px}}
+@media (width < 928px){.store-media{flex:none !important;aspect-ratio:16/9}}
 </style>
 </helmet>
 <div style="width:100%;background:#FFFFFF;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C">
@@ -90,11 +97,14 @@ background-repeat:no-repeat, no-repeat, repeat;
 <div style="display:flex;flex-wrap:wrap;gap:12px">
 <a href="#urunler" style="display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:999px;background:#FF5A1F;color:#0B0B0C;text-decoration:none;font-weight:700;font-size:17px">Ürünleri Gör</a>
 <a href="https://wa.me/905305179003?text=Enstr%C3%BCman%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:999px;border:2px solid #0B0B0C;color:#0B0B0C;text-decoration:none;font-weight:600;font-size:17px">WhatsApp’tan Sor</a>
+<a href="#shopier" style="display:inline-flex;align-items:center;min-height:48px;padding:0 12px;font-weight:600;text-underline-offset:4px">Online Satış</a>
 </div>
 </div>
 <div style="flex:1 1 380px;min-width:0">
 <div style="max-width:520px;margin:0 auto">
-<div class="media-frame media-satis-hero" style="aspect-ratio:4/5;border-radius:32px"></div>
+<div class="media-frame media-satis-hero" style="aspect-ratio:4/5;border-radius:32px">
+<img src="./gorseller/satis-hero.jpg" srcset="./gorseller/satis-hero-640.jpg 640w, ./gorseller/satis-hero.jpg 1120w" sizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)" width="1120" height="1400" fetchpriority="high" alt="Temsili müzik mağazasında bir klasik gitar ve dijital piyano">
+</div>
 </div>
 </div>
 </section>
@@ -113,10 +123,12 @@ background-repeat:no-repeat, no-repeat, repeat;
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C;margin-bottom:16px">Öne çıkan enstrümanlar</span>
 <h2 style="margin:0 0 20px;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Sesini <em class="baslik-vurgusu">seç.</em></h2>
 <p style="margin:0 0 40px;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Piyano, gitar ve keman başta olmak üzere farklı seviyelere, ihtiyaçlara ve müzik tarzlarına hitap eden enstrümanları keşfedin. Fiyat ve stok bilgisi için bize ulaşabilirsiniz.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px 24px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:32px 24px">
 <sc-for list="{{products}}" as="p" hint-placeholder-count="3">
 <article style="display:flex;flex-direction:column;min-width:0">
-<div class="media-frame {{p.media}}" style="aspect-ratio:4/3;border-radius:24px"></div>
+<div class="media-frame" style="aspect-ratio:4/3;border-radius:24px">
+<img src="./gorseller/{{p.image}}.jpg" srcset="./gorseller/{{p.image}}-480.jpg 480w, ./gorseller/{{p.image}}.jpg 960w" sizes="auto, (min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="960" height="720" loading="lazy" decoding="async" alt="{{p.imageAlt}}">
+</div>
 <div style="display:flex;flex-direction:column;gap:12px;padding-top:18px">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#C2410C">{{p.no}} · {{p.tag}}</span>
 <h3 style="margin:0;font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.05">{{p.name}}</h3>
@@ -131,6 +143,20 @@ background-repeat:no-repeat, no-repeat, repeat;
 </article>
 </sc-for>
 </div>
+</section>
+
+<!-- Online satış -->
+<section id="online-satis" class="online-sales" aria-labelledby="online-satis-baslik">
+<h2 id="online-satis-baslik">Online <em class="baslik-vurgusu">satış.</em></h2>
+<sc-for list="{{salesChannels}}" as="channel">
+<article id="{{channel.id}}" class="online-sales-card">
+<div>
+<h3>{{channel.name}}</h3>
+<p>{{channel.description}}</p>
+</div>
+<a class="online-sales-action" href="{{channel.url}}" target="_blank" rel="noopener">{{channel.actionLabel}}</a>
+</article>
+</sc-for>
 </section>
 
 <!-- Markalar -->
@@ -171,13 +197,15 @@ background-repeat:no-repeat, no-repeat, repeat;
 <p style="margin:0 0 36px;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Enstrümanları yakından inceleyin, seslerini dinleyin ve size uygun modeli mağazamızda deneyin. Karabük 100. Yıl’daki mağazamızda sizi bekleriz.</p>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
 <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column">
-<div class="media-frame media-magaza store-media" style="flex:1;min-height:0;border-radius:28px"></div>
+<div class="media-frame store-media" style="flex:1;min-height:0;border-radius:28px">
+<img src="./gorseller/satis-magaza.jpg" srcset="./gorseller/satis-magaza-640.jpg 640w, ./gorseller/satis-magaza.jpg 1200w" sizes="auto, (min-width:1280px) 596px, (min-width:928px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="1200" height="675" loading="lazy" decoding="async" alt="Piyano ve gitarların sergilendiği temsili müzik mağazası">
+</div>
 </div>
 <div style="flex:1 1 420px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;justify-content:center">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C">Adres</span>
 <h3 style="margin:0;font-weight:700;font-size:28px;line-height:1.15;letter-spacing:-0.02em">Soul Müzik Sanat Atölyesi</h3>
 <p style="margin:0;font-size:17px;line-height:1.6;color:#3E3E42">100. Yıl Mahallesi<br>1006. Sokak 15/A<br>Karabük</p>
-<p style="margin:0;font-size:17px;line-height:1.6;color:#3E3E42"><span style="font-weight:700;color:#0B0B0C">Çalışma saatleri:</span><br>11:00 – 19:00</p>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#3E3E42"><span style="font-weight:700;color:#0B0B0C">Çalışma saatleri:</span><br>Her gün 11:00–19:00</p>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:4px">
 <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Soul+M%C3%BCzik+Sanat+At%C3%B6lyesi%2C+100.+Y%C4%B1l+Mahallesi+1006.+Sokak+15%2FA%2C+Karab%C3%BCk" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#0B0B0C;color:#FFFFFF;text-decoration:none;font-weight:700">Yol Tarifi Al</a>
 <a href="https://wa.me/905305179003" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid #0B0B0C;color:#0B0B0C;text-decoration:none;font-weight:600">WhatsApp</a>
@@ -259,7 +287,7 @@ background-repeat:no-repeat, no-repeat, repeat;
 </div>
 <div style="display:flex;flex-direction:column;gap:4px">
 <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#F08A5D">Çalışma Saatleri</span>
-<span>11:00 – 19:00</span>
+<span>Her gün 11:00–19:00</span>
 </div>
 </div>
 </div>
@@ -278,21 +306,24 @@ const words = ['Piyano','Gitar','Keman','Dijital Piyano','Ses Sistemleri','Akses
 const ticker = words.concat(words).map((w) => ({ word: w }));
 return {
 ticker,
+salesChannels: [
+{ id: 'shopier', name: 'Shopier', url: null, actionLabel: 'Shopier Mağazasına Git', description: 'Seçili ürünleri Shopier mağazamızda inceleyin.' }
+],
 products: [
 {
-no: '01', name: 'Piyano', tag: 'Dijital & akustik', media: 'media-piyano',
+no: '01', name: 'Piyano', tag: 'Dijital & akustik', image: 'satis-piyano', imageAlt: 'Temsili görselde siyah dijital piyano',
 text: 'Dijital piyanolar, klavyeler, akustik ve klasik piyanolar. Başlangıç seviyesinden profesyonel kullanıma kadar geniş seçenekler.',
 bullets: ['Dijital ve akustik modeller', 'Farklı seviye ve bütçeler', 'Yetkili bayi güvencesi'],
 wa: 'Piyano%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.'
 },
 {
-no: '02', name: 'Gitar', tag: 'Klasik, akustik, elektro', media: 'media-gitar',
+no: '02', name: 'Gitar', tag: 'Klasik, akustik, elektro', image: 'satis-gitar', imageAlt: 'Temsili görselde klasik, akustik ve elektro gitar',
 text: 'Klasik, akustik ve elektro gitarlar. Yeni başlayanlar ve sahne kullanımı için doğru modeli birlikte seçelim.',
 bullets: ['Klasik, akustik ve elektro', 'Aksesuar ve ekipman desteği', 'Model ve marka danışmanlığı'],
 wa: 'Gitar%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.'
 },
 {
-no: '03', name: 'Keman', tag: 'Yaylı çalgılar', media: 'media-keman',
+no: '03', name: 'Keman', tag: 'Yaylı çalgılar', image: 'satis-keman', imageAlt: 'Temsili görselde kutusunda bir keman ve yay',
 text: 'Kemanlar ve yaylı çalgılar. Doğru ölçü, ses karakteri ve aksesuar seçimi için yanınızdayız.',
 bullets: ['Farklı ölçü seçenekleri', 'Yay ve aksesuar desteği', 'Bakım ve teknik destek'],
 wa: 'Keman%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.'
@@ -322,5 +353,24 @@ faqs: [
 }
 </script>
 <script src="./menu.js"></script>
+<script>
+if (window.location.hash === '#shopier') {
+  const scrollToShopier = () => {
+    const card = document.getElementById('shopier');
+    if (!card) return false;
+    if (window.location.hash === '#shopier') {
+      card.scrollIntoView({ behavior: 'instant', block: 'start' });
+    }
+    return true;
+  };
+
+  if (!scrollToShopier()) {
+    const observer = new MutationObserver(() => {
+      if (scrollToShopier()) observer.disconnect();
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+}
+</script>
 </body>
 </html>

@@ -17,6 +17,7 @@ Google Maps konumu ve WhatsApp iletişim formu içerir.
   - `satis-gitar.jpg` (4:3)
   - `satis-keman.jpg` (4:3)
   - `satis-magaza.jpg` (16:9)
+  The matching `-480.jpg` and `-640.jpg` files serve smaller screens via `srcset`.
 - `support.js`, `vendor/` — what the pages need to run in a browser; not part
   of the design.
 

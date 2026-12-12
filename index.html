@@ -3,12 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soul Müzik – Piyano, Gitar, Keman Satışı ve Teknik Destek</title>
-<meta name="description" content="Soul Müzik: piyano, gitar, keman ve diğer enstrüman satışı, aksesuarlar, bakım ve teknik destek. NUX, Kurzweil ve Artesia yetkili bayisi.">
+<title>Soul Müzik Karabük | Enstrüman Satışı ve Teknik Destek</title>
+<meta name="description" content="Karabük 100. Yıl’da piyano, gitar, keman, aksesuar ve enstrüman teknik desteği. NUX, Kurzweil ve Artesia yetkili bayisi Soul Müzik her gün 11.00–19.00 açık.">
+<link rel="canonical" href="https://tunckurtuncu.github.io/soulmuzik/">
 <meta name="theme-color" content="#FF5A1F">
-<meta property="og:title" content="Soul Müzik – Piyano, Gitar, Keman Satışı ve Teknik Destek">
+<meta property="og:title" content="Soul Müzik Karabük | Enstrüman Satışı ve Teknik Destek">
 <meta property="og:description" content="Enstrüman satışı, aksesuarlar ve teknik destek. Piyano, gitar, keman ve daha fazlası; NUX, Kurzweil ve Artesia yetkili bayisi.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Soul Müzik">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://tunckurtuncu.github.io/soulmuzik/">
+<meta property="og:image" content="https://tunckurtuncu.github.io/soulmuzik/gorseller/satis-magaza.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Piyano ve gitarların sergilendiği temsili müzik mağazası">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "@id": "https://tunckurtuncu.github.io/soulmuzik/#soul-muzik",
+  "name": "Soul Müzik Sanat Atölyesi",
+  "url": "https://tunckurtuncu.github.io/soulmuzik/",
+  "telephone": "+90 530 517 90 03",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "100. Yıl Mahallesi, 1006. Sokak 15/A",
+    "addressLocality": "Karabük",
+    "addressRegion": "Karabük",
+    "addressCountry": "TR"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "11:00",
+    "closes": "19:00"
+  },
+  "sameAs": ["https://www.instagram.com/soulmuzik.karabuk/"]
+}
+</script>
 <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
 <link rel="stylesheet" href="./tipografi.css">
 <link rel="stylesheet" href="./menu.css">
@@ -20,8 +53,6 @@
 <body>
 <x-dc>
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>
 html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
@@ -37,6 +68,17 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 .phone-field input{flex:1;min-width:0;height:100%;border:0;padding:0 16px 0 8px;background:transparent;font-size:16px;font-family:inherit;outline:none}
 .brand-logo{height:96px;width:auto;display:block}
 .footer-logo{height:80px;width:auto;display:block}
+.location-map{position:relative;flex:1 1 560px;min-width:0;min-height:clamp(300px,40vw,440px);box-sizing:border-box;border:3px solid #0B0B0C;border-radius:28px;overflow:hidden;background:#F5F5F5}
+.location-map iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
+.location-map-preview,.location-map-credit{display:none}
+@media (max-width:720px){
+  .location-map iframe{display:none}
+  .location-map-preview{position:absolute;inset:0;display:block}
+  .location-map-preview:focus-visible{outline:3px solid #0B0B0C;outline-offset:-5px}
+  .location-map-preview img{display:block;width:100%;height:100%;object-fit:cover}
+  .location-map-label{position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;background:#FFFFFF;color:#0B0B0C;font-size:14px;font-weight:700}
+  .location-map-credit{position:absolute;right:12px;bottom:8px;display:block;padding:3px 6px;border-radius:4px;background:#FFFFFF;color:#3E3E42;font-size:11px}
+}
 details.faq-item{border-bottom:1px solid #D4D4D8}
 details.faq-item > summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 0;cursor:pointer;list-style:none}
 details.faq-item > summary::-webkit-details-marker{display:none}
@@ -182,7 +224,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <h2 style="margin:0 0 20px;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Hayalinizdeki<br>enstrümanla <em class="baslik-vurgusu">tanışın.</em></h2>
 <p style="margin:0 0 16px;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Müzik yolculuğunuzda size eşlik edecek doğru enstrümanı bulmanız için buradayız. Farklı seviyelere, ihtiyaçlara ve müzik tarzlarına hitap eden enstrümanları ve müzik ekipmanlarını keşfedebilirsiniz.</p>
 <p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Başlangıç seviyesinden profesyonel kullanıma kadar geniş ürün seçeneklerimizle kaliteli müzik deneyimini ulaşılabilir kılmayı hedefliyoruz.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 48px;border-top:3px solid #0B0B0C;margin-top:36px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:0 48px;border-top:3px solid #0B0B0C;margin-top:36px">
 <sc-for list="{{categories}}" as="c" hint-placeholder-count="6">
 <div style="display:flex;align-items:center;gap:14px;padding:22px 0;border-bottom:1px solid #D4D4D8">
 <span aria-hidden="true" style="flex:0 0 10px;width:10px;height:10px;border-radius:50%;background:#FF5A1F"></span>
@@ -191,7 +233,9 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 </sc-for>
 </div>
 
-<div style="margin-top:48px;background:#0B0B0C;border-radius:28px;padding:36px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px">
+<a href="./satis.html#shopier" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;margin-top:12px;font-weight:600;text-underline-offset:4px">Online satış <span aria-hidden="true">→</span></a>
+
+<div style="margin-top:32px;background:#0B0B0C;border-radius:28px;padding:36px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px">
 <div style="flex:1 1 440px;min-width:0">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#FF5A1F;margin-bottom:14px">Yetkili bayisi olduğumuz markalar</span>
 <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 28px">
@@ -282,14 +326,19 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <h2 style="margin:0 0 20px;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Bizi <em class="baslik-vurgusu">ziyaret edin.</em></h2>
 <p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Enstrümanlar ve teknik destek için atölyemize bekliyoruz. Karabük 100. Yıl’da, sizi de aramızda görmek isteriz.</p>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch;margin-top:36px">
-<div style="flex:1 1 560px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;overflow:hidden;background:#0B0B0C">
-<iframe title="Soul Müzik Sanat Atölyesi Google Maps konumu" src="https://maps.google.com/maps?q=Soul+M%C3%BCzik+Sanat+At%C3%B6lyesi%2C+100.+Y%C4%B1l+Mahallesi+1006.+Sokak+15%2FA%2C+Karab%C3%BCk&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="width:100%;height:clamp(300px,40vw,440px);border:0;display:block" allowfullscreen></iframe>
+<div class="location-map">
+<iframe title="Soul Müzik Sanat Atölyesi Google Maps konumu" src="https://maps.google.com/maps?q=Soul+M%C3%BCzik+Sanat+At%C3%B6lyesi%2C+100.+Y%C4%B1l+Mahallesi+1006.+Sokak+15%2FA%2C+Karab%C3%BCk&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" width="600" height="440" loading="lazy" allowfullscreen></iframe>
+<a class="location-map-preview" href="https://maps.google.com/maps?cid=4965354545039005036" target="_blank" rel="noopener" aria-label="Soul Müzik konumunu Google Haritalar’da aç">
+<img src="./gorseller/magaza-konum.png" width="640" height="640" loading="lazy" alt="">
+<span class="location-map-label">Google Haritalar’da Aç</span>
+</a>
+<a class="location-map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap katkıcıları</a>
 </div>
 <div style="flex:1 1 320px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;justify-content:center">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C">Adres</span>
 <h3 style="margin:0;font-weight:700;font-size:28px;line-height:1.15;letter-spacing:-0.02em">Soul Müzik Sanat Atölyesi</h3>
 <p style="margin:0;font-size:17px;line-height:1.6;color:#3E3E42">100. Yıl Mahallesi<br>1006. Sokak 15/A<br>Karabük</p>
-<p style="margin:0;font-size:17px;line-height:1.6;color:#3E3E42"><span style="font-weight:700;color:#0B0B0C">Çalışma saatleri:</span><br>11:00 – 19:00</p>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#3E3E42"><span style="font-weight:700;color:#0B0B0C">Çalışma saatleri:</span><br>Her gün 11:00–19:00</p>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:4px">
 <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Soul+M%C3%BCzik+Sanat+At%C3%B6lyesi%2C+100.+Y%C4%B1l+Mahallesi+1006.+Sokak+15%2FA%2C+Karab%C3%BCk" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#0B0B0C;color:#FFFFFF;text-decoration:none;font-weight:700">Yol Tarifi Al</a>
 <a href="tel:+905305179003" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid #0B0B0C;color:#0B0B0C;text-decoration:none;font-weight:600">Ara</a>
@@ -311,7 +360,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div><span style="font-weight:700">E-posta:</span> <a href="mailto:soulmuzikatolye@gmail.com" style="color:#0B0B0C;font-weight:600">soulmuzikatolye@gmail.com</a></div>
 <div><span style="font-weight:700">Instagram:</span> <a href="https://www.instagram.com/soulmuzik.karabuk?dmpr=N3l0Ym9mdnM2a3d1" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600">@soulmuzik.karabuk</a></div>
 <div><span style="font-weight:700">Adres:</span> 100. Yıl Mahallesi, 1006. Sokak 15/A, Karabük</div>
-<div><span style="font-weight:700">Çalışma saatleri:</span> 11:00 – 19:00</div>
+<div><span style="font-weight:700">Çalışma saatleri:</span> Her gün 11:00–19:00</div>
 </div>
 </div>
 <form id="wa-form" style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:16px">
@@ -364,7 +413,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 </div>
 <div style="display:flex;flex-direction:column;gap:4px">
 <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#F08A5D">Çalışma Saatleri</span>
-<span>11:00 – 19:00</span>
+<span>Her gün 11:00–19:00</span>
 </div>
 </div>
 </div>

@@ -23,3 +23,11 @@ h2 {
 button, input, select, textarea {
   font-family: inherit;
 }
+
+@media (max-width: 480px) {
+  main a {
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
