@@ -1,20 +1,20 @@
 # Soul Müzik – web sitesi
 
 Soul Müzik Sanat Atölyesi için statik web sitesi. Ana sayfa `index.html`,
-dersler sayfası `dersler.html`. Site; ders tanıtımları, Instagram bağlantısı,
-Google Maps konumu ve WhatsApp başvuru formu içerir.
+mağaza/satış sayfası `satis.html`. Site; enstrüman satışı, Instagram bağlantısı,
+Google Maps konumu ve WhatsApp iletişim formu içerir.
 
 ## Contents
 
 - `index.html` — the home page (production page name). It is an exported
   Design Component: an `<x-dc>` template + a small logic class. The values
   live in its inline `style="…"` attributes and the `<helmet><style>` block.
-- `dersler.html` — the Soul Akademi lesson detail page, using the same
-  design language. Lesson images and filenames are described in
+- `satis.html` — the store/sales page for pianos, guitars, violins and other
+  instruments. Product images and filenames are described in
   `gorseller/OKUBENI.txt`.
-- `Tasarim2.dc.html`, `Dersler.dc.html` — legacy URLs that redirect to
-  `index.html` and `dersler.html` so old links keep working.
-- `gorseller/` — lesson images used by the lesson page.
+- `Tasarim2.dc.html`, `dersler.html`, `Dersler.dc.html` — legacy URLs that
+  redirect to `index.html` and `satis.html` so old links keep working.
+- `gorseller/` — product and store images used by the sales page.
 - `support.js`, `vendor/` — what the pages need to run in a browser; not part
   of the design.
 
@@ -42,6 +42,6 @@ The included `.nojekyll` file keeps the folder structure intact. The site will
 be available at `https://tunckurtuncu.github.io/soulmuzik/` after the first
 deployment.
 
-The application form opens WhatsApp with the entered name, phone, service and
+The application form opens WhatsApp with the entered name, phone, product and
 optional note. A live internet connection is required for the Google Maps
 embed and Instagram link.

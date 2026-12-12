@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soul Müzik – Hayallerin notalara dönüştüğü yer</title>
-<meta name="description" content="Soul Müzik: piyano, gitar, keman ve diğer enstrüman eğitimleri, enstrüman satışı, bakım ve teknik destek. Soul Akademi, Soul Mağaza ve Soul Teknik tek çatı altında.">
+<title>Soul Müzik – Piyano, Gitar, Keman Satışı ve Teknik Destek</title>
+<meta name="description" content="Soul Müzik: piyano, gitar, keman ve diğer enstrüman satışı, aksesuarlar, bakım ve teknik destek. NUX, Kurzweil ve Artesia yetkili bayisi.">
 <meta name="theme-color" content="#FF5A1F">
-<meta property="og:title" content="Soul Müzik – Hayallerin notalara dönüştüğü yer">
-<meta property="og:description" content="Müzik eğitimi, enstrüman satışı ve teknik destek. Piyano, gitar, keman ve diğer enstrüman dersleri; NUX, Kurzweil ve Artesia yetkili bayisi.">
+<meta property="og:title" content="Soul Müzik – Piyano, Gitar, Keman Satışı ve Teknik Destek">
+<meta property="og:description" content="Enstrüman satışı, aksesuarlar ve teknik destek. Piyano, gitar, keman ve daha fazlası; NUX, Kurzweil ve Artesia yetkili bayisi.">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
 <link rel="stylesheet" href="./tipografi.css">
@@ -24,10 +24,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>
 html{scroll-behavior:smooth}
-html,body{overflow-x:hidden}
+html,body{overflow-x:clip}
 body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C;background:#FFFFFF}
 a{color:#C2410C}a:hover{color:#9A3412}
-section[id],div[id]{scroll-margin-top:24px}
+header{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #EFEFF2}
+section[id],div[id]{scroll-margin-top:152px}
 img{max-width:100%}
 input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 .phone-field{display:flex;align-items:center;height:52px;border:2px solid #0B0B0C;border-radius:14px;background:#FFFFFF;overflow:hidden;box-sizing:border-box}
@@ -97,7 +98,7 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion: reduce){.spin,.slide{animation:none !important}html{scroll-behavior:auto}}
-@media (max-width:720px){.lesson-arrow{display:none !important}.brand-logo{height:76px}.footer-logo{height:64px}.site-nav{flex-wrap:nowrap !important;width:100%;overflow-x:auto;gap:0 12px !important;padding-bottom:2px;scrollbar-width:none;font-size:14px !important}.site-nav::-webkit-scrollbar{display:none}.site-nav a{white-space:nowrap}}
+@media (max-width:720px){.brand-logo{height:76px}.footer-logo{height:64px}section[id],div[id]{scroll-margin-top:128px}}
 </style>
 </helmet>
 <div style="width:100%;background:#FFFFFF;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C">
@@ -112,11 +113,10 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 </button>
 <nav id="site-menu" class="site-nav" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;font-size:15px;font-weight:500">
 <a href="#hakkimizda" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Hakkımızda</a>
-<a href="./dersler.html" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Dersler</a>
-<a href="#magaza" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Mağaza</a>
+<a href="./satis.html" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Mağaza</a>
 <a href="#teknik" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Teknik Destek</a>
-<a href="#blog" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Blog</a>
-<a href="#kayit" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#0B0B0C;color:#FFFFFF;text-decoration:none;font-weight:600">Deneme Dersi</a>
+<a href="#konum" style="color:#0B0B0C;text-decoration:none;padding:12px 0">Konum</a>
+<a href="#kayit" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#0B0B0C;color:#FFFFFF;text-decoration:none;font-weight:600">Bize Ulaşın</a>
 </nav>
 </header>
 
@@ -125,10 +125,10 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <section id="top" style="max-width:1280px;margin:0 auto;padding:40px 32px 72px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
 <div class="home-hero-copy">
 <h1 class="home-hero-title"><span>Müzik</span> <span>senin <em>sesin.</em></span></h1>
-<p class="home-hero-description">Müzik dersleri, enstrüman danışmanlığı ve teknik destek. Karabük’te her yaştan müzisyen için.</p>
+<p class="home-hero-description">Piyano, gitar, keman ve daha fazlası. Enstrüman satışı, ürün danışmanlığı ve teknik destek. Karabük’te her yaştan müzisyen için.</p>
 <div class="home-hero-actions">
-<a class="home-hero-primary" href="#kayit">Ücretsiz Deneme Dersi</a>
-<a class="home-hero-secondary" href="./dersler.html">Dersleri Gör <span aria-hidden="true">→</span></a>
+<a class="home-hero-primary" href="./satis.html">Ürünleri Keşfet</a>
+<a class="home-hero-secondary" href="#kayit">Bize Ulaşın <span aria-hidden="true">→</span></a>
 </div>
 </div>
 <div style="flex:1 1 380px;min-width:0;display:flex;justify-content:center">
@@ -157,45 +157,11 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <h2 style="margin:0;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Müziğin<br>birleştirdiği<br><em class="baslik-vurgusu">yerdeyiz.</em></h2>
 </div>
 <div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:20px">
-<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42">Soul Müzik, müziğin yalnızca öğretilmediği, aynı zamanda sevildiği ve yaşatıldığı bir yer olma hayaliyle kuruldu. Alanında deneyimli eğitmenlerimiz, müziğe gönül veren ekibimiz ve kaliteli enstrüman seçeneklerimizle her yaştan insanı müzikle buluşturuyoruz.</p>
-<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42">Müzik eğitimlerinin yanı sıra enstrüman satışı, bakım ve tamir hizmetlerimizle ihtiyaçlarınıza tek çatı altında çözüm sunuyoruz. Başlangıç seviyesinden profesyonel kullanıma kadar geniş ürün seçenekleri ve teknik destekle müzik yolculuğunuzun her aşamasında yanınızdayız.</p>
-<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42">Bizim için her öğrenci yeni bir hikâye, her enstrüman yeni bir keşif, her melodi yeni bir başlangıçtır.</p>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42">Soul Müzik, müziğin sevildiği ve yaşatıldığı bir yer olma hayaliyle kuruldu. Deneyimli ekibimiz, müziğe gönül veren kadromuz ve kaliteli enstrüman seçeneklerimizle her yaştan insanı müzikle buluşturuyoruz.</p>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42">Enstrüman satışı, bakım ve tamir hizmetlerimizle ihtiyaçlarınıza tek çatı altında çözüm sunuyoruz. Başlangıç seviyesinden profesyonel kullanıma kadar geniş ürün seçenekleri ve teknik destekle müzik yolculuğunuzun her aşamasında yanınızdayız.</p>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42">Bizim için her enstrüman yeni bir keşif, her melodi yeni bir başlangıçtır.</p>
 <p style="margin:8px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:21px;line-height:1.35;letter-spacing:-0.01em;color:#C2410C">Soul Müzik – Hayallerin notalara dönüştüğü yer.</p>
 </div>
-</div>
-</section>
-
-<!-- Dersler -->
-<section id="dersler" style="max-width:1280px;margin:0 auto;padding:64px 32px 48px;box-sizing:border-box">
-<span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C;margin-bottom:16px">Soul Akademi</span>
-<h2 style="margin:0 0 20px;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Dersler</h2>
-<p style="margin:0 0 40px;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">İlk notandan kendi melodine… Müziğe başlamak, kendini ifade etmenin en güzel yollarından biridir. Her yaşa ve seviyeye uygun eğitim anlayışıyla müzik yolculuğunuza eşlik ediyoruz.</p>
-<div style="border-top:3px solid #0B0B0C">
-<sc-for list="{{lessons}}" as="l" hint-placeholder-count="4">
-<a href="./dersler.html#{{l.id}}" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;padding:32px 0;border-bottom:1px solid #D4D4D8;text-decoration:none;color:inherit">
-<span style="flex:0 0 56px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;color:#C2410C">{{l.no}}</span>
-<h3 style="flex:1 1 240px;margin:0;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1;letter-spacing:-0.04em">{{l.name}}</h3>
-<p style="flex:1 1 280px;margin:0;font-size:17px;line-height:1.6;color:#3E3E42;max-width:420px">{{l.text}}</p>
-<span aria-hidden="true" class="lesson-arrow" style="flex:0 0 auto;width:56px;height:56px;border-radius:50%;background:#0B0B0C;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
-</a>
-</sc-for>
-</div>
-
-<div style="margin-top:48px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-start">
-<h3 style="flex:1 1 220px;margin:0;font-weight:700;font-size:28px;letter-spacing:-0.02em">Eğitim anlayışımız</h3>
-<div style="flex:2 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px 32px">
-<sc-for list="{{approach}}" as="a" hint-placeholder-count="4">
-<div style="display:flex;gap:14px;align-items:flex-start">
-<span aria-hidden="true" style="flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:#FF5A1F;display:flex;align-items:center;justify-content:center;margin-top:2px"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" fill="none" stroke="#0B0B0C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
-<p style="margin:0;font-size:17px;line-height:1.55;color:#3E3E42">{{a.text}}</p>
-</div>
-</sc-for>
-</div>
-</div>
-
-<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:12px">
-<a href="./dersler.html" style="display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:999px;background:#FF5A1F;color:#0B0B0C;text-decoration:none;font-weight:700;font-size:17px">Dersleri Detaylı İncele</a>
-<a href="#kayit" style="display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:999px;border:2px solid #0B0B0C;color:#0B0B0C;text-decoration:none;font-weight:600;font-size:17px">Eğitim Kaydı İçin İletişime Geçin</a>
 </div>
 </section>
 
@@ -224,7 +190,7 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 </div>
 <p style="margin:14px 0 0;font-size:15px;line-height:1.6;color:#C9C9CD;max-width:520px">Kaliteli ve güvenilir ürünleri müzikseverlerle buluşturuyoruz.</p>
 </div>
-<a href="#kayit" style="flex:0 0 auto;display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:999px;background:#FF5A1F;color:#0B0B0C;text-decoration:none;font-weight:700;font-size:17px">Tüm Ürünleri İncele</a>
+<a href="./satis.html" style="flex:0 0 auto;display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:999px;background:#FF5A1F;color:#0B0B0C;text-decoration:none;font-weight:700;font-size:17px">Tüm Ürünleri İncele</a>
 </div>
 </section>
 
@@ -264,28 +230,13 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 </div>
 </section>
 
-<!-- Blog -->
-<section id="blog" style="max-width:1280px;margin:0 auto;padding:48px 32px 56px;box-sizing:border-box">
-<span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C;margin-bottom:16px">Blog</span>
-<h2 style="margin:0 0 20px;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Müzik <em class="baslik-vurgusu">dünyasından</em></h2>
-<p style="margin:0 0 40px;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Müzik hakkında merak ettikleriniz, enstrüman seçiminde dikkat edilmesi gerekenler ve müzikal gelişiminize katkı sağlayacak içerikler Soul Müzik Blog’da.</p>
-<div style="border-top:3px solid #0B0B0C">
-<sc-for list="{{posts}}" as="p" hint-placeholder-count="7">
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:24px 0;border-bottom:1px solid #D4D4D8">
-<span style="flex:0 0 56px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;color:#C2410C">{{p.no}}</span>
-<h3 style="flex:1 1 320px;margin:0;font-weight:700;font-size:clamp(22px,2.6vw,32px);line-height:1.15;letter-spacing:-0.02em">{{p.title}}</h3>
-</div>
-</sc-for>
-</div>
-</section>
-
 <!-- Sosyal Medya -->
 <section id="sosyal" style="padding:48px 16px;box-sizing:border-box">
 <div style="max-width:1280px;margin:0 auto;background:#0B0B0C;border-radius:36px;padding:64px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:36px">
 <div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:18px">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#FF5A1F">Sosyal Medya</span>
 <h2 style="margin:0;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1;color:#FFFFFF">Instagram’da<br><em class="baslik-vurgusu" style="color:#FF5A1F">Soul Müzik.</em></h2>
-<p style="margin:0;font-size:18px;line-height:1.65;color:#C9C9CD;max-width:560px">Derslerden kareler, enstrümanlar, atölye haberleri ve daha fazlası. Tek sosyal medya hesabımız Instagram’da.</p>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#C9C9CD;max-width:560px">Ürünlerden kareler, yeni gelenler, atölye haberleri ve daha fazlası. Tek sosyal medya hesabımız Instagram’da.</p>
 </div>
 <div style="flex:0 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px;align-items:flex-start">
 <div style="width:72px;height:72px;border-radius:22px;background:#FF5A1F;display:flex;align-items:center;justify-content:center">
@@ -315,7 +266,7 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <section id="konum" style="max-width:1280px;margin:0 auto;padding:48px 32px 64px;box-sizing:border-box">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C;margin-bottom:16px">Konum</span>
 <h2 style="margin:0 0 20px;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1">Bizi <em class="baslik-vurgusu">ziyaret edin.</em></h2>
-<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Dersler, enstrümanlar ve teknik destek için atölyemize bekliyoruz. Karabük 100. Yıl’da, sizi de aramızda görmek isteriz.</p>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#3E3E42;max-width:760px">Enstrümanlar ve teknik destek için atölyemize bekliyoruz. Karabük 100. Yıl’da, sizi de aramızda görmek isteriz.</p>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch;margin-top:36px">
 <div style="flex:1 1 560px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;overflow:hidden;background:#0B0B0C">
 <iframe title="Soul Müzik Sanat Atölyesi Google Maps konumu" src="https://maps.google.com/maps?q=Soul+M%C3%BCzik+Sanat+At%C3%B6lyesi%2C+100.+Y%C4%B1l+Mahallesi+1006.+Sokak+15%2FA%2C+Karab%C3%BCk&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="width:100%;height:clamp(300px,40vw,440px);border:0;display:block" allowfullscreen></iframe>
@@ -338,8 +289,8 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <div style="max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:24px">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#0B0B0C">İletişim</span>
-<h2 style="margin:0;font-weight:700;font-size:clamp(38px,5.5vw,72px);line-height:0.98;color:#0B0B0C">Sizin hikâyeniz hangi notayla <em class="baslik-vurgusu">başlayacak?</em></h2>
-<p style="margin:0;font-size:18px;line-height:1.55;color:#0B0B0C;max-width:440px">Eğitimlerimiz, enstrümanlarımız, alışveriş ve teknik destek hizmetlerimiz hakkında bilgi almak için bize ulaşabilirsiniz.</p>
+<h2 style="margin:0;font-weight:700;font-size:clamp(38px,5.5vw,72px);line-height:0.98;color:#0B0B0C">Hangi enstrümanı <em class="baslik-vurgusu">arıyorsunuz?</em></h2>
+<p style="margin:0;font-size:18px;line-height:1.55;color:#0B0B0C;max-width:440px">Enstrümanlarımız, fiyatlar ve teknik destek hizmetlerimiz hakkında bilgi almak için bize ulaşabilirsiniz.</p>
 <div style="display:flex;flex-direction:column;gap:10px;font-size:17px;line-height:1.5;color:#0B0B0C">
 <div><span style="font-weight:700">Telefon:</span> <a href="tel:+905305179003" style="color:#0B0B0C;font-weight:600">0530 517 90 03</a></div>
 <div><span style="font-weight:700">WhatsApp:</span> <a href="https://wa.me/905305179003" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600">Mesaj gönderin</a></div>
@@ -360,9 +311,9 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 </div>
 <span id="wa-phone-help" style="font-weight:400;font-size:12px;line-height:1.4;color:#0B0B0C">10 haneli numara. Örnek: 555 555 55 55</span>
 </label>
-<label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#0B0B0C">İlgilendiğiniz hizmet
-<select id="wa-service" name="Hizmet" style="height:52px;padding:0 12px;border-radius:14px;border:2px solid #0B0B0C;background:#FFFFFF;font-size:16px;font-family:inherit">
-<option>Piyano Eğitimi</option><option>Gitar Eğitimi</option><option>Keman Eğitimi</option><option>Diğer Enstrüman Eğitimi</option><option>Enstrüman Satın Alma</option><option>Teknik Destek</option><option>Genel Bilgi</option>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#0B0B0C">İlgilendiğiniz ürün
+<select id="wa-service" name="Ürün" style="height:52px;padding:0 12px;border-radius:14px;border:2px solid #0B0B0C;background:#FFFFFF;font-size:16px;font-family:inherit">
+<option>Piyano</option><option>Gitar</option><option>Keman</option><option>Diğer Enstrümanlar</option><option>Ses Sistemleri / Aksesuar</option><option>Teknik Destek</option><option>Genel Bilgi</option>
 </select>
 </label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#0B0B0C"><span>Açıklama <span style="font-weight:400">(opsiyonel)</span></span>
@@ -405,7 +356,7 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 </div>
 <div style="max-width:1280px;margin:32px auto 0;padding-top:20px;border-top:1px solid #2A2A2E;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:#A1A1AA">
 <span>© 2026 Soul Müzik. Tüm hakları saklıdır.</span>
-<span>Müzik eğitimi · Enstrüman · Teknik destek</span>
+<span>Enstrüman satışı · Teknik destek</span>
 </div>
 </footer>
 
@@ -414,22 +365,10 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":9200}}'>
 class Component extends DCLogic {
 renderVals() {
-const words = ['Piyano','Gitar','Keman','Soul Akademi','Soul Mağaza','Soul Teknik','NUX','Kurzweil','Artesia','Soul Müzik'];
+const words = ['Piyano','Gitar','Keman','Dijital Piyano','Ses Sistemleri','Aksesuarlar','NUX','Kurzweil','Artesia','Soul Müzik'];
 const ticker = words.concat(words).map((w) => ({ word: w }));
 return {
 ticker,
-lessons: [
-{ no: '01', id: 'piyano', name: 'Piyano', text: 'Müziğin temelini keşfedin. Nota bilgisi, ritim, teknik gelişim ve eser yorumlama çalışmalarıyla piyano becerilerinizi geliştirin.' },
-{ no: '02', id: 'gitar', name: 'Gitar', text: 'Akorlardan melodilere uzanan keyifli bir yolculuğa çıkın. Klasik, akustik ve farklı gitar türlerinde müzikal becerilerinizi geliştirin.' },
-{ no: '03', id: 'keman', name: 'Keman', text: 'Yaylı çalgıların eşsiz dünyasını keşfedin. Doğru teknik, müzikal ifade ve düzenli çalışmalarla kendinizi geliştirin.' },
-{ no: '04', id: 'diger-enstrumanlar', name: 'Diğer Enstrümanlar', text: 'Müziğin farklı renkleriyle tanışın. İlgi alanınıza ve hedeflerinize uygun enstrüman eğitimleri hakkında bilgi alın.' }
-],
-approach: [
-{ text: 'Öğrenci seviyesine uygun eğitim programları.' },
-{ text: 'Bireysel gelişimi destekleyen ders yaklaşımı.' },
-{ text: 'Deneyimli eğitmen kadrosu.' },
-{ text: 'Müziği sevdiren ve teşvik eden öğrenme ortamı.' }
-],
 categories: [
 'Dijital piyanolar ve klavyeler',
 'Akustik ve klasik piyanolar',
@@ -446,27 +385,18 @@ services: [
 { no: '04', title: 'Teknik destek ve danışmanlık' }
 ],
 values: [
-{ no: '01', title: 'Eğitim', text: 'Deneyimli eğitmenlerle müzikal gelişiminizi destekliyoruz.' },
+{ no: '01', title: 'Ürün Çeşitliliği', text: 'Dijital piyanodan akustik piyanoya, gitardan keman ve aksesuara geniş ürün yelpazesi.' },
 { no: '02', title: 'Kalite', text: 'Güvenilir markalar ve özenle seçilmiş enstrümanları sunuyoruz.' },
 { no: '03', title: 'Güven', text: 'Satış öncesinde ve sonrasında ihtiyaçlarınıza yönelik destek sağlıyoruz.' },
 { no: '04', title: 'Teknik Destek', text: 'Enstrüman bakım ve onarım hizmetleriyle yanınızdayız.' },
 { no: '05', title: 'Tutku', text: 'Müziği yalnızca bir iş değil, bir yaşam biçimi olarak görüyoruz.' }
 ],
-posts: [
-{ no: '01', title: 'Hangi Piyano ile Başlamalıyım?' },
-{ no: '02', title: 'Çocuklar İçin En Uygun Müzik Enstrümanı Hangisi?' },
-{ no: '03', title: 'Gitar Öğrenmeye Nereden Başlanmalı?' },
-{ no: '04', title: 'Dijital Piyano Alırken Nelere Dikkat Edilmeli?' },
-{ no: '05', title: 'Keman Bakımı Nasıl Yapılır?' },
-{ no: '06', title: 'Müzik Eğitiminin Çocukların Gelişimine Katkıları' },
-{ no: '07', title: 'Enstrümanınızı Daha Uzun Ömürlü Kullanmanın Yolları' }
-],
 faqs: [
-{ q: 'Müzik eğitimlerine kimler katılabilir?', a: 'Müziğe ilgi duyan çocuklar ve yetişkinler, seviyelerine uygun eğitim seçeneklerimiz hakkında bilgi alabilir.' },
-{ q: 'Daha önce hiç enstrüman çalmadım. Derslere katılabilir miyim?', a: 'Elbette. Başlangıç seviyesine uygun eğitimlerle müzik yolculuğunuza ilk adımınızı atabilirsiniz.' },
-{ q: 'İnternet üzerinden enstrüman satın alabilir miyim?', a: 'Evet. Online mağazamız üzerinden ürünlerimizi inceleyebilir ve alışveriş yapabilirsiniz.' },
-{ q: 'Hangi markaların ürünlerini satıyorsunuz?', a: 'NUX, Kurzweil ve Artesia yetkili bayisi olarak bu markaların ürünlerini müşterilerimizle buluşturuyoruz.' },
-{ q: 'Enstrüman tamiri yapıyor musunuz?', a: 'Evet. Enstrümanların bakım, arıza tespiti ve onarım ihtiyaçları için teknik destek hizmetimizden yararlanabilirsiniz. Hizmet kapsamı ve uygunluk için bizimle iletişime geçebilirsiniz.' }
+{ q: 'Hangi enstrümanla başlamalıyım?', a: 'Piyano, gitar veya keman arasında karar veremiyorsanız mağazamızda ihtiyacınıza ve hedefinize uygun seçeneği birlikte belirleyebiliriz.' },
+{ q: 'Ürünleri mağazada deneyebilir miyim?', a: 'Evet. Mağazamızda enstrümanları inceleyebilir, seslerini dinleyebilir ve size uygun modeli deneyebilirsiniz.' },
+{ q: 'İnternet üzerinden enstrüman satın alabilir miyim?', a: 'Ürünlerimiz hakkında bilgi almak ve sipariş vermek için WhatsApp veya telefon üzerinden bize ulaşabilirsiniz.' },
+{ q: 'Hangi markaların ürünlerini satıyorsunuz?', a: 'NUX, Kurzweil ve Artesia yetkili bayisi olarak bu markaların ürünlerini müzikseverlerle buluşturuyoruz.' },
+{ q: 'Enstrüman tamiri yapıyor musunuz?', a: 'Evet. Enstrümanların bakım, arıza tespiti ve onarım ihtiyaçları için teknik destek hizmetimizden yararlanabilirsiniz.' }
 ]
 };
 }
@@ -523,11 +453,11 @@ faqs: [
     var service = read(form, '#wa-service');
     var note = read(form, '#wa-note');
     var lines = [
-      'Merhaba, Soul Müzik için başvuru yapmak istiyorum.',
+      'Merhaba, Soul Müzik’ten bilgi almak istiyorum.',
       '',
       'Ad Soyad: ' + name,
       'Telefon: +90 ' + formatTrPhone(phone),
-      'İlgilendiğim hizmet: ' + service
+      'İlgilendiğim ürün: ' + service
     ];
     if (note) lines.push('Açıklama: ' + note);
     var url = 'https://wa.me/905305179003?text=' + encodeURIComponent(lines.join('\n'));

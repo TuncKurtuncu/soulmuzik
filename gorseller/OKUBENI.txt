@@ -1,11 +1,12 @@
-SOUL MÜZİK – DERSLER SAYFASI GÖRSELLERİ
+SOUL MÜZİK – MAĞAZA / SATIŞ SAYFASI GÖRSELLERİ
 
-Dersler sayfası aşağıdaki JPG dosyalarını ilgili alanlarda gösterir.
+Satış sayfası aşağıdaki JPG dosyalarını ilgili alanlarda gösterir.
 
-1. akademi-hero.jpg      → Dersler sayfası üst görsel alanı (dikey, yaklaşık 4:5)
-2. piyano.jpg            → Piyano dersi görsel alanı (yatay, yaklaşık 4:3)
-3. gitar.jpg             → Gitar dersi görsel alanı (yatay, yaklaşık 4:3)
-4. keman.jpg             → Keman dersi görsel alanı (yatay, yaklaşık 4:3)
-5. diger-enstrumanlar.jpg → Diğer Enstrümanlar görsel alanı (yatay, yaklaşık 4:3)
+1. satis-hero.jpg    → Satış sayfası üst görsel alanı (dikey, yaklaşık 4:5)
+2. satis-piyano.jpg  → Piyano ürün kartı görseli (yatay, yaklaşık 4:3)
+3. satis-gitar.jpg   → Gitar ürün kartı görseli (yatay, yaklaşık 4:3)
+4. satis-keman.jpg   → Keman ürün kartı görseli (yatay, yaklaşık 4:3)
+5. satis-magaza.jpg  → Mağaza içi geniş görsel (yatay, yaklaşık 16:9)
 
-Görseller yapay zekâyla üretilmiş temsili ders sahneleridir.
+Görseller eklenene kadar alanlarda tasarıma uygun koyu yer tutucular görünür.
+Görseller eklendikten sonra sayfadaki "Görsel alanı" etiketlerini kaldırabilirsiniz.
