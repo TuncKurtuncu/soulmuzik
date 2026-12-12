@@ -10,11 +10,13 @@ Google Maps konumu ve WhatsApp iletişim formu içerir.
   Design Component: an `<x-dc>` template + a small logic class. The values
   live in its inline `style="…"` attributes and the `<helmet><style>` block.
 - `satis.html` — the store/sales page for pianos, guitars, violins and other
-  instruments. Product images and filenames are described in
-  `gorseller/OKUBENI.txt`.
-- `Tasarim2.dc.html`, `dersler.html`, `Dersler.dc.html` — legacy URLs that
-  redirect to `index.html` and `satis.html` so old links keep working.
-- `gorseller/` — product and store images used by the sales page.
+  instruments.
+- `gorseller/` — product and store images used by the sales page:
+  - `satis-hero.jpg` (4:5)
+  - `satis-piyano.jpg` (4:3)
+  - `satis-gitar.jpg` (4:3)
+  - `satis-keman.jpg` (4:3)
+  - `satis-magaza.jpg` (16:9)
 - `support.js`, `vendor/` — what the pages need to run in a browser; not part
   of the design.
 
