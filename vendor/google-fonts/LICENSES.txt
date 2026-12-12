@@ -1,4 +1,4 @@
-The font files in this folder were downloaded unchanged from Google Fonts (fonts.gstatic.com) when the page was exported. Google Fonts serves each family in pieces, one file per range of characters, so these may not be complete families. Each family’s license follows and still applies to its files. If you pass the files on, keep this text with them.
+The numbered font files in this folder were downloaded unchanged from Google Fonts (fonts.gstatic.com) when the page was exported. Google Fonts serves each family in pieces, one file per range of characters, so these may not be complete families. The inter-tr.woff2 and space-grotesk-tr.woff2 files are subsets of 6.woff2 and 9.woff2 respectively. Each family’s license follows and still applies to its files. If you pass the files on, keep this text with them.
 
 Inter
 

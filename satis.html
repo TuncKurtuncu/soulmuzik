@@ -23,7 +23,8 @@
 <link rel="stylesheet" href="./menu.css">
 <link rel="stylesheet" href="./popup.css">
 <link rel="preload" as="image" href="./gorseller/logo-384.jpg" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" imagesrcset="./gorseller/satis-hero-640.webp 640w, ./gorseller/satis-hero.webp 1120w" imagesizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(max-width:720px)" imagesrcset="./gorseller/satis-hero-480.webp 480w, ./gorseller/satis-hero-640.webp 640w" imagesizes="(min-width:584px) 520px, calc(100vw - 64px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(width > 720px)" imagesrcset="./gorseller/satis-hero-640.webp 640w, ./gorseller/satis-hero.webp 1120w" imagesizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)" fetchpriority="high">
 <script defer src="./popup.js"></script>
 <style>
 html{scroll-behavior:smooth}
@@ -105,6 +106,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div style="max-width:520px;margin:0 auto">
 <div class="media-frame media-satis-hero" style="aspect-ratio:4/5;border-radius:32px">
 <picture>
+<source type="image/webp" media="(max-width:720px)" srcset="./gorseller/satis-hero-480.webp 480w, ./gorseller/satis-hero-640.webp 640w" sizes="(min-width:584px) 520px, calc(100vw - 64px)">
 <source type="image/webp" srcset="./gorseller/satis-hero-640.webp 640w, ./gorseller/satis-hero.webp 1120w" sizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)">
 <img src="./gorseller/satis-hero.jpg" srcset="./gorseller/satis-hero-640.jpg 640w, ./gorseller/satis-hero.jpg 1120w" sizes="(min-width:1280px) 520px, (min-width:1012px) calc(43vw - 48px), (min-width:584px) 520px, calc(100vw - 64px)" width="1120" height="1400" fetchpriority="high" alt="Temsili müzik mağazasında bir klasik gitar ve dijital piyano">
 </picture>
@@ -146,6 +148,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <article style="display:flex;flex-direction:column;min-width:0">
 <div class="media-frame" style="aspect-ratio:4/3;border-radius:24px">
 <picture>
+<source type="image/webp" media="(max-width:720px)" srcset="./gorseller/satis-piyano-480.webp 480w, ./gorseller/satis-piyano-640.webp 640w" sizes="(min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <source type="image/webp" srcset="./gorseller/satis-piyano-480.webp 480w, ./gorseller/satis-piyano.webp 960w" sizes="(min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <img src="./gorseller/satis-piyano.jpg" srcset="./gorseller/satis-piyano-480.jpg 480w, ./gorseller/satis-piyano.jpg 960w" sizes="auto, (min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="960" height="720" loading="lazy" decoding="async" alt="Temsili görselde siyah dijital piyano">
 </picture>
@@ -165,6 +168,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <article style="display:flex;flex-direction:column;min-width:0">
 <div class="media-frame" style="aspect-ratio:4/3;border-radius:24px">
 <picture>
+<source type="image/webp" media="(max-width:720px)" srcset="./gorseller/satis-gitar-480.webp 480w, ./gorseller/satis-gitar-640.webp 640w" sizes="(min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <source type="image/webp" srcset="./gorseller/satis-gitar-480.webp 480w, ./gorseller/satis-gitar.webp 960w" sizes="(min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <img src="./gorseller/satis-gitar.jpg" srcset="./gorseller/satis-gitar-480.jpg 480w, ./gorseller/satis-gitar.jpg 960w" sizes="auto, (min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="960" height="720" loading="lazy" decoding="async" alt="Temsili görselde klasik, akustik ve elektro gitar">
 </picture>
@@ -184,6 +188,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <article style="display:flex;flex-direction:column;min-width:0">
 <div class="media-frame" style="aspect-ratio:4/3;border-radius:24px">
 <picture>
+<source type="image/webp" media="(max-width:720px)" srcset="./gorseller/satis-keman-480.webp 480w, ./gorseller/satis-keman-640.webp 640w" sizes="(min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <source type="image/webp" srcset="./gorseller/satis-keman-480.webp 480w, ./gorseller/satis-keman.webp 960w" sizes="(min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <img src="./gorseller/satis-keman.jpg" srcset="./gorseller/satis-keman-480.jpg 480w, ./gorseller/satis-keman.jpg 960w" sizes="auto, (min-width:1280px) 390px, (min-width:952px) calc((100vw - 112px) / 3), (min-width:648px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="960" height="720" loading="lazy" decoding="async" alt="Temsili görselde kutusunda bir keman ve yay">
 </picture>
@@ -269,6 +274,7 @@ details.faq-item > p{margin:0 0 28px;font-size:17px;line-height:1.65;color:#3E3E
 <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column">
 <div class="media-frame store-media" style="flex:1;min-height:0;border-radius:28px">
 <picture>
+<source type="image/webp" media="(max-width:720px)" srcset="./gorseller/satis-magaza-640.webp">
 <source type="image/webp" srcset="./gorseller/satis-magaza-640.webp 640w, ./gorseller/satis-magaza.webp 1200w" sizes="(min-width:1280px) 596px, (min-width:928px) calc((100vw - 88px) / 2), calc(100vw - 64px)">
 <img src="./gorseller/satis-magaza.jpg" srcset="./gorseller/satis-magaza-640.jpg 640w, ./gorseller/satis-magaza.jpg 1200w" sizes="auto, (min-width:1280px) 596px, (min-width:928px) calc((100vw - 88px) / 2), calc(100vw - 64px)" width="1200" height="675" loading="lazy" decoding="async" alt="Piyano ve gitarların sergilendiği temsili müzik mağazası">
 </picture>

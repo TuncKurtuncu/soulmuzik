@@ -3,6 +3,7 @@
     id: 'magaza-acilis-1',
     image: './gorseller/acilis-duyurusu.jpg',
     imageWebp: './gorseller/acilis-duyurusu.webp',
+    imageMobileWebp: './gorseller/acilis-duyurusu-560.webp',
     title: 'Enstrümanını bul.',
     description: 'Piyano, gitar ve keman seçeneklerini Soul Müzik’te keşfet.',
     buttonText: 'Mağazayı İncele',
@@ -26,6 +27,7 @@
   dialog.innerHTML = `
     <button class="opening-popup-close" type="button" aria-label="Duyuruyu kapat" autofocus>×</button>
     <picture>
+      <source media="(max-width: 720px)" type="image/webp">
       <source type="image/webp">
       <img class="opening-popup-image" width="1040" height="585" alt="" fetchpriority="high">
     </picture>
@@ -37,7 +39,9 @@
   `;
 
   const image = dialog.querySelector('img');
-  dialog.querySelector('source').srcset = campaign.imageWebp;
+  const [mobileImage, mainImage] = dialog.querySelectorAll('source');
+  mobileImage.srcset = campaign.imageMobileWebp;
+  mainImage.srcset = campaign.imageWebp;
   image.src = campaign.image;
   dialog.querySelector('h2').textContent = campaign.title;
   dialog.querySelector('p').textContent = campaign.description;
