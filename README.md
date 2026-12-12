@@ -6,9 +6,7 @@ Google Maps konumu ve WhatsApp iletişim formu içerir.
 
 ## Contents
 
-- `index.html` — the home page (production page name). It is an exported
-  Design Component: an `<x-dc>` template + a small logic class. The values
-  live in its inline `style="…"` attributes and the `<helmet><style>` block.
+- `index.html` — the home page, including the WhatsApp enquiry form.
 - `satis.html` — the store/sales page for pianos, guitars, violins and other
   instruments.
 - `gorseller/` — product and store images used by the sales page:
@@ -17,9 +15,9 @@ Google Maps konumu ve WhatsApp iletişim formu içerir.
   - `satis-gitar.jpg` (4:3)
   - `satis-keman.jpg` (4:3)
   - `satis-magaza.jpg` (16:9)
-  The matching `-480.jpg` and `-640.jpg` files serve smaller screens via `srcset`.
-- `support.js`, `vendor/` — what the pages need to run in a browser; not part
-  of the design.
+  The pages use responsive WebP images with JPG fallbacks.
+- `menu.js`, `popup.js` — mobile navigation and the opening announcement.
+  Both pages serve their main content directly as HTML.
 
 ## Google Fonts
 
@@ -27,15 +25,9 @@ Packed under `vendor/google-fonts/`, with their licenses in `LICENSES.txt` there
 
 ## Viewing
 
-Extract the .zip, then double-click `index.html`. What it links on the web
-loads only while online. Files ending in .jsx need a compiler from the web, so
-parts of the page built from them work only while online.
-
-Opened that way, the page shows the design as it was exported. If part of it
-stays blank, it may load module scripts, a script over 2 MB, or files of its
-own. To see those, or your own edits to these files, open it through a local
-web server: for example, run `python3 -I -m http.server --bind localhost` in
-this folder and open http://localhost:8000/.
+Double-click `index.html` to open the site from disk. To preview it over HTTP,
+run `python3 -I -m http.server --bind localhost` from this folder and open
+http://localhost:8000/.
 
 ## Publishing
 
