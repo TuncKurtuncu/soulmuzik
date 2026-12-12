@@ -27,7 +27,7 @@ html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
 body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C;background:#FFFFFF}
 a{color:#C2410C}a:hover{color:#9A3412}
-header{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #EFEFF2}
+.site-header{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #EFEFF2}
 section[id],div[id]{scroll-margin-top:152px}
 img{max-width:100%}
 input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
@@ -104,6 +104,7 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <div style="width:100%;background:#FFFFFF;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C">
 
 <!-- Üst menü -->
+<div class="site-header">
 <header style="max-width:1280px;margin:0 auto;padding:20px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <a href="#top" aria-label="Soul Müzik Sanat Atölyesi" style="display:flex;align-items:center;text-decoration:none">
 <img class="brand-logo" src="./logo.jpeg" alt="Soul Müzik Sanat Atölyesi" width="192" height="96">
@@ -119,6 +120,7 @@ input::placeholder,textarea::placeholder{color:#52525B;opacity:1}
 <a href="#kayit" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#0B0B0C;color:#FFFFFF;text-decoration:none;font-weight:600">Bize Ulaşın</a>
 </nav>
 </header>
+</div>
 
 <main>
 <!-- Hero -->

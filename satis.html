@@ -27,7 +27,7 @@ html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
 body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C;background:#FFFFFF}
 a{color:#C2410C}a:hover{color:#9A3412}
-header{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #EFEFF2}
+.site-header{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #EFEFF2}
 section[id],div[id]{scroll-margin-top:152px}
 img{max-width:100%}
 .brand-logo{height:96px;width:auto;display:block}
@@ -52,6 +52,7 @@ background-repeat:no-repeat, no-repeat, repeat;
 <div style="width:100%;background:#FFFFFF;font-family:'Inter',system-ui,sans-serif;color:#0B0B0C">
 
 <!-- Üst menü -->
+<div class="site-header">
 <header style="max-width:1280px;margin:0 auto;padding:20px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <a href="./index.html" aria-label="Soul Müzik ana sayfa" style="display:flex;align-items:center;text-decoration:none">
 <img class="brand-logo" src="./logo.jpeg" alt="Soul Müzik Sanat Atölyesi" width="192" height="96">
@@ -67,6 +68,7 @@ background-repeat:no-repeat, no-repeat, repeat;
 <a href="./index.html#kayit" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#0B0B0C;color:#FFFFFF;text-decoration:none;font-weight:600">Bize Ulaşın</a>
 </nav>
 </header>
+</div>
 
 <main>
 <!-- Hero -->
@@ -83,10 +85,7 @@ background-repeat:no-repeat, no-repeat, repeat;
 <div style="flex:1 1 380px;min-width:0">
 <div style="max-width:520px;margin:0 auto">
 <div class="media-frame media-satis-hero" style="aspect-ratio:4/5;border-radius:32px"></div>
-<div style="display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:13px;color:#71717A">
-<span>Mağazamızdan bir kare</span>
-<span style="color:#C2410C;font-weight:600">Görsel alanı</span>
-</div>
+<p style="margin:10px 0 0;font-size:13px;color:#71717A">Yapay zekâyla üretilmiş temsili mağaza görseli</p>
 </div>
 </div>
 </section>
@@ -109,10 +108,7 @@ background-repeat:no-repeat, no-repeat, repeat;
 <sc-for list="{{products}}" as="p" hint-placeholder-count="3">
 <article style="display:flex;flex-direction:column;min-width:0">
 <div class="media-frame {{p.media}}" style="aspect-ratio:4/3;border-radius:24px"></div>
-<div style="display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:13px;color:#71717A">
-<span>{{p.name}} ürün görseli</span>
-<span style="color:#C2410C;font-weight:600">Görsel alanı</span>
-</div>
+<p style="margin:10px 0 0;font-size:13px;color:#71717A">Yapay zekâyla üretilmiş temsili ürün görseli</p>
 <div style="display:flex;flex-direction:column;gap:12px;padding-top:18px">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#C2410C">{{p.no}} · {{p.tag}}</span>
 <h3 style="margin:0;font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.05">{{p.name}}</h3>
@@ -168,10 +164,7 @@ background-repeat:no-repeat, no-repeat, repeat;
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch">
 <div style="flex:1 1 560px;min-width:0">
 <div class="media-frame media-magaza" style="aspect-ratio:16/9;border-radius:28px"></div>
-<div style="display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:13px;color:#71717A">
-<span>Mağaza içi görsel</span>
-<span style="color:#C2410C;font-weight:600">Görsel alanı</span>
-</div>
+<p style="margin:10px 0 0;font-size:13px;color:#71717A">Yapay zekâyla üretilmiş temsili mağaza görseli</p>
 </div>
 <div style="flex:1 1 320px;min-width:0;border:3px solid #0B0B0C;border-radius:28px;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;justify-content:center">
 <span style="display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#C2410C">Adres</span>
